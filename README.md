@@ -1,16 +1,15 @@
-## Hi there 👋
+# Tal Shalom
+Data Scientist | Machine Learning, Deep Learning & NLP
 
-<!--
-**talshalom98-private/talshalom98-private** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Selected Projects
 
-Here are some ideas to get you started:
+### Emotion Detection with Cognitive Signals
+Joint project with Matan Shiloni exploring word surprisal and human reading times, and their use in transformer-based emotion classification.
+[Project repository](https://github.com/MShiloni22/Surp_RT_Project)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Topic-Based Sentiment Analysis for Hotel-Choice Prediction
+Joint project with Nimrod Solomon studying how topic-level sentiment in hotel reviews can support human-choice prediction in persuasion games.
+
+### Target-Aware Infrared Super-Resolution
+Joint research project with Shelly Serafimovich on preserving small targets in thermal-image super-resolution. My contributions include exploratory data analysis, evaluation metrics and results analysis.
+[Project repository](https://github.com/shelly-serafimovich/target-aware-infrared-sr)
